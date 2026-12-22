@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Přes naše uši k vlastní duši — online kurz s Karolínou Kofroňovou</title>
+<meta name="description" content="8týdenní online kurz pro ty, kdo chtějí lépe naslouchat sobě a rozumět tomu, jak je život vede. Od 21. 1. 2027, každý čtvrtek 18–20 h na Zoomu.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="cs_CZ">
+<meta property="og:site_name" content="Karolína Kofroňová">
+<meta property="og:title" content="Přes naše uši k vlastní duši — online kurz s Karolínou Kofroňovou">
+<meta property="og:description" content="8týdenní online kurz pro ty, kdo chtějí lépe naslouchat sobě a rozumět tomu, jak je život vede.">
+<meta property="og:url" content="https://kofronova.cz/kurz-pres-nase-usi.html">
+<meta property="og:image" content="https://kofronova.cz/assets/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Karolína Kofroňová – lektorka hlubokého naslouchání a koučka">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="assets/fonts/fraunces-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/worksans-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/style.css">
+<style>
+  .narrow { max-width: 720px; margin-left: auto; margin-right: auto; }
+  .wrap.narrow { max-width: 768px; }
+  .center { text-align: center; }
+  .center .btn-row, .offer .btn-row { justify-content: center; }
+  [id] { scroll-margin-top: 80px; }
+
+  .dark { background: var(--primary-dark); color: #f4efe6; }
+  .dark h2 { color: #fff; }
+  .dark .btn-ghost { color: #fff; border-color: #fff; }
+  .btn-light { background: #fff; color: var(--primary-dark); }
+
+  .intro { padding: 52px 0; }
+  .intro h2 { text-align: center; max-width: 620px; margin: 0 auto 32px; }
+  .facts { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px 40px; margin: 0; }
+  .facts > div { border-top: 1px solid rgba(255,255,255,0.35); padding-top: 14px; }
+  .facts dt { font-family: "Fraunces", Georgia, serif; font-size: 1.25rem; color: var(--accent-soft); }
+  .facts dd { margin: 0; }
+
+  .strip { background: #a96a3f; color: #fff; padding: 46px 0; text-align: center; }
+  .strip p { font-family: "Fraunces", Georgia, serif; font-size: clamp(1.4rem, 2.6vw, 1.9rem); line-height: 1.35; margin: 0 auto; max-width: 760px; text-wrap: balance; }
+
+  .pull { font-family: "Fraunces", Georgia, serif; font-size: clamp(1.35rem, 2.3vw, 1.6rem); line-height: 1.4; color: var(--primary); margin: 1.1em 0; }
+  .dark .pull { color: var(--accent-soft); }
+
+  .scenes { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin-top: 36px; }
+  .scenes .point { font-weight: 600; color: var(--primary-dark); }
+  .scenes .quote { margin: 0; }
+
+  .split { display: grid; grid-template-columns: 320px 1fr; gap: 56px; align-items: start; }
+  .split.flip { grid-template-columns: 1fr 320px; }
+  .side-photo { position: sticky; top: 110px; }
+  .side-photo img { display: block; width: 100%; height: auto; border-radius: var(--radius); }
+
+  .sessions { list-style: none; counter-reset: s; padding: 0; margin: 40px 0 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+  .sessions li { counter-increment: s; padding: 24px 20px; }
+  .sessions li::before { content: counter(s); display: block; font-family: "Fraunces", Georgia, serif; font-size: 2rem; line-height: 1; color: var(--accent); margin-bottom: 14px; }
+  .sessions h3 { font-size: 1.12rem; }
+  .sessions p { font-size: 0.95rem; }
+  .dates { color: var(--ink-soft); font-size: 0.9rem; display: block; margin-bottom: 4px; }
+
+  .offer { max-width: 760px; text-align: center; }
+  .offer .price { font-family: "Fraunces", Georgia, serif; font-size: clamp(3rem, 7vw, 4.4rem); line-height: 1.1; color: #fff; margin: 0.3em 0; }
+  .offer .includes { background: var(--bg); color: var(--ink); text-align: left; border-radius: var(--radius); padding: 30px 34px; margin: 32px 0; }
+  .offer .fine { font-size: 0.85rem; margin: 20px 0 0; }
+  .offer .fine a { color: #fff; }
+
+  #ochutnavka .signup { margin: 26px auto 0; text-align: left; }
+
+  /* MailerLite formulář na ochutnávku (id 50265544) */
+  #mlb2-50265544.ml-form-embedContainer.ml-subscribe-form .ml-form-embedWrapper.embedForm .ml-form-embedBody .ml-form-embedSubmit button.primary { font-family: "Work Sans", sans-serif !important; font-size: 0.98rem !important; font-weight: 600 !important; background-color: var(--primary) !important; color: #fff !important; border: 0 !important; border-radius: 999px !important; padding: 14px 28px !important; height: auto !important; }
+  #mlb2-50265544.ml-form-embedContainer.ml-subscribe-form .ml-form-embedWrapper.embedForm .ml-form-embedBody .ml-form-embedSubmit button.primary:hover { background-color: var(--primary-dark) !important; }
+  #mlb2-50265544.ml-form-embedContainer.ml-subscribe-form .ml-form-embedWrapper.embedForm .label-description, #mlb2-50265544.ml-form-embedContainer.ml-subscribe-form .ml-form-embedWrapper.embedForm .label-description p { font-family: "Work Sans", sans-serif !important; font-size: 0.85rem !important; line-height: 1.5 !important; color: var(--ink-soft) !important; }
+  #mlb2-50265544.ml-form-embedContainer.ml-subscribe-form .ml-form-embedWrapper.embedForm .ml-form-successBody h4 { font-family: "Fraunces", Georgia, serif !important; color: var(--primary-dark) !important; }
+  #mlb2-50265544.ml-form-embedContainer.ml-subscribe-form .ml-form-embedWrapper.embedForm .ml-form-successBody p { font-family: "Work Sans", sans-serif !important; font-size: 1rem !important; line-height: 1.6 !important; color: var(--ink) !important; }
+
+  .faq h3 { font-size: 1.1rem; margin: 1.6em 0 0.4em; }
+
+  @media (max-width: 960px) { .sessions { grid-template-columns: 1fr 1fr; } }
+  @media (max-width: 800px) {
+    .split, .split.flip { grid-template-columns: 1fr; gap: 28px; }
+    .side-photo { position: static; width: 240px; }
+    .flip .side-photo { order: -1; }
+  }
+  @media (max-width: 700px) {
+    .scenes, .facts { grid-template-columns: 1fr; }
+    section { padding: 54px 0; }
+    .strip { padding: 40px 0; }
+  }
+  @media (max-width: 520px) { .sessions { grid-template-columns: 1fr; } .offer .includes { padding: 24px 22px; } }
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html">
+      <img src="assets/logo-circle.png" alt="Karolína Kofroňová – logo">
+      <span>
+        <span class="brand-name">Karolína Kofroňová</span>
+        <span class="brand-tagline">Hluboké naslouchání &amp; 3P</span>
+      </span>
+    </a>
+    <button class="nav-toggle" aria-label="Otevřít menu" onclick="document.querySelector('.main-nav').classList.toggle('open')">☰</button>
+    <nav class="main-nav">
+      <a href="index.html">Úvod</a>
+      <a href="o-mne.html">O mně</a>
+      <a href="kurz-pres-nase-usi.html" class="current">Kurz Přes naše uši</a>
+      <a href="e-book.html">E-book zdarma</a>
+      <a href="o-mne.html#kontakt">Kontakt</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero" style="padding:70px 0;">
+  <span class="ring r1" aria-hidden="true"></span>
+  <span class="ring r2" aria-hidden="true"></span>
+  <div class="wrap hero-flex">
+    <div class="hero-inner">
+      <span class="eyebrow">8týdenní online kurz · od 21. ledna 2027</span>
+      <h1>Přes naše uši k vlastní duši</h1>
+      <p class="lede">Pro ty, kdo chtějí lépe naslouchat sobě a rozumět tomu, jak je život vede.</p>
+      <div class="btn-row">
+        <a class="btn btn-accent" href="#prihlaska">Chci se přihlásit</a>
+        <a class="btn btn-ghost" href="#ochutnavka">Nejdřív ochutnávka zdarma</a>
+      </div>
+    </div>
+    <div class="hero-photo">
+      <img src="assets/photos/hero-program.jpg" alt="Karolína Kofroňová">
+    </div>
+  </div>
+</section>
+
+<section class="dark intro">
+  <div class="wrap">
+    <h2>Osm večerů, ve kterých si naslouchání zažijete na vlastní kůži</h2>
+    <dl class="facts">
+      <div><dt>Kdy</dt><dd>čtvrtky 18–20 hodin, od 21. 1. do 11. 3. 2027</dd></div>
+      <div><dt>Kde</dt><dd>online na Zoomu, ze setkání je záznam</dd></div>
+      <div><dt>S kým</dt><dd>ve skupině nejvýš dvaceti lidí</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="narrow">
+      <h2>Znáte to?</h2>
+      <p>Chtěli byste se na chvíli zastavit a zeptat se sami sebe, co vlastně chcete. Ne co by bylo rozumné, ne co by udělali druzí. Co chcete vy.</p>
+      <p>Jenže pokaždé, když se o to pokusíte, něco se postaví do cesty.</p>
+    </div>
+
+    <div class="scenes">
+      <div class="card">
+        <h3>Večer, kdy je konečně klid</h3>
+        <p>Děti spí nebo jsou z domu, práce je hotová, telefon leží obrazovkou dolů. Sednete si a řeknete si: teď.</p>
+        <p>A do toho ticha se okamžitě nahrnou myšlenky. Co jste dnes nestihli. Co musíte zítra. Co jste měli říct jinak.</p>
+        <p class="point">Po pár minutách sáhnete po telefonu zpátky, protože ticho je najednou hlučnější než celý den.</p>
+      </div>
+      <div class="card">
+        <h3>Rozhodnutí, které obracíte už poněkolikáté</h3>
+        <p>Probrali jste ho s partnerem, s kamarádkou, přečetli jste pár článků. Každý vám nabídl trochu jiný pohled a každý dával smysl.</p>
+        <p>Teď víte mnohem víc než na začátku. Jen pořád nevíte, co chcete vy sami.</p>
+        <p class="point">A čím víc názorů slyšíte, tím tišeji zní ten váš.</p>
+      </div>
+      <div class="card">
+        <h3>Přání, které si stihnete rozmluvit dřív, než ho doopravdy uslyšíte</h3>
+        <p>Napadne vás něco, co byste opravdu chtěli udělat. Na okamžik ucítíte radost, skoro nadšení.</p>
+        <p>A hned za ní přijde: Co by na to řekli ostatní? Můžu si to vůbec dovolit? Není to nezodpovědné?</p>
+        <p class="point">Za pár minut je přání pryč. Zůstane jen zvláštní smutek, který neumíte pojmenovat.</p>
+      </div>
+      <div class="card">
+        <h3>Dvě hodiny u kávy</h3>
+        <p>Kamarádka vypráví, co se děje doma, v práci i ve vztazích, a vy ji s trpělivostí posloucháte. Umíte to.</p>
+        <p>Cestou domů si uvědomíte, že na otázku, jak se máte vy, vlastně nedošlo.</p>
+        <p class="point">A když se na to doma zeptáte sami sebe, nevíte, co odpovědět.</p>
+      </div>
+      <div class="card">
+        <h3>Tolik toho víte</h3>
+        <p>Knihy s podtrženými větami, kurzy, rozhovory, které vám kdysi změnily pohled na život.</p>
+        <p>A přesto ve chvíli, kdy na tom opravdu záleží, zareagujete úplně stejně jako před lety.</p>
+        <p class="point">Jako by všechno to vědění zůstalo v hlavě a do života nedošlo.</p>
+      </div>
+      <div class="card">
+        <h3>Život, který vypadá správně</h3>
+        <p>Kdysi jste si přáli přesně to, co dnes máte. Práci, rodinu, domov.</p>
+        <p>A přesto se občas ozve tichá otázka: Je tohle ještě moje cesta?</p>
+        <p class="point">Rychle ji zaženete, protože nevíte, co s ní. A ona se za čas vrátí.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="strip">
+  <div class="wrap"><p>Kdy jste se naposledy zeptali sami sebe, co chcete vy?</p></div>
+</section>
+
+<section>
+  <div class="wrap narrow">
+    <h2>Co nám vlastně brání?</h2>
+    <p>Ve všech těch chvílích je něco společného. Chceme sami sebe slyšet. Jen ten vlastní hlas nebývá tak hlasitý jako všechno ostatní.</p>
+    <p>Hlasitější je „měl bych“ a „musím“.</p>
+    <p>Hlasitější jsou názory druhých, i ty, které nikdo nahlas neřekl, jen si je domýšlíme.</p>
+    <p>Hlasitější je strach, že se rozhodneme špatně. Potřeba mít jistotu dřív, než uděláme první krok. A hlava, která chce všechno vyřešit hned teď.</p>
+    <p>A tak ho přeslechneme. Ne proto, že by tam nebyl. A ne proto, že bychom něco dělali špatně.</p>
+    <p class="pull">Spíš jsme se naučili poslouchat všechno ostatní dřív než sebe.</p>
+    <p>Neznamená to, že je s vámi něco v nepořádku. Možná jste jen došli na místo, kde starý způsob přestal stačit. A tam často začíná něco nového.</p>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap split">
+    <div class="side-photo">
+      <img src="assets/photos/inset-o-mne.jpg" alt="Karolína Kofroňová u kvetoucího šeříku">
+    </div>
+    <div>
+      <h2>Několik let jsem věděla, že chci pryč</h2>
+      <p>Pracovala jsem na velkém úřadě, kde bylo několik stovek zaměstnanců. Jednoho dne mě napadlo, že tam nemám kam vyrůst. Že jestli zůstanu, budu celý život dělat stejnou práci za velmi podobné peníze.</p>
+      <p>Něco ve mně říkalo:</p>
+      <p class="pull">„Ty prostě chceš pryč.“</p>
+      <p>Jenže hned se roztočil kolotoč pochybností. Co bych dělala místo toho? Vždyť nic jiného neumím. A ta práce mě svým způsobem pořád bavila, cítila jsem se v ní užitečná a peníze taky nebyly tak špatné.</p>
+      <p>Trvalo to několik let. Ta myšlenka se vracela znovu a znovu a já jsem jí pokaždé odpověděla stejně: nevím, co místo toho.</p>
+      <p>Až jednou přišla jiná. Když budu čekat, až mi něco přijde do cesty, možná se nikdy nedočkám. Co když se musím nejdřív rozhodnout odejít, a teprve pak se může ukázat něco nového?</p>
+      <p>S tou myšlenkou přišel úplně jiný pocit. Pořád jsem nevěděla, co budu dělat. Ale byla jsem rozhodnutá.</p>
+      <p>Vyprávěla jsem to kamarádce. Naslouchala mi a pak řekla: „Hele, a co ty školení? Vždyť ty seš taky lektor, ne?“</p>
+      <p>Školila jsem už tehdy, při práci. Vždycky jsem si vzala den dovolené, odškolila a vrátila se zpátky do kanceláře. Měla jsem to celou dobu přímo před sebou. Ten nápad vyslovila kamarádka, ale odpověď přišla zevnitř, ze mě:</p>
+      <p class="pull">„Aha, tohle je ono.“</p>
+      <p>Během několika dní jsem měla zaplněný diář a věděla jsem, že můžu s klidem odejít.</p>
+      <p>Není to návod a neříkám, že máte dát výpověď. Pro mě to tehdy byla odpověď na mou otázku. Ta vaše může být úplně jiná.</p>
+    </div>
+  </div>
+</section>
+
+<section class="dark">
+  <div class="wrap narrow">
+    <h2>A co když je to jinak?</h2>
+    <p>Většina z nás se naučila, že když nevíme, musíme víc přemýšlet. Projít to ještě jednou. A ještě důkladněji.</p>
+    <p class="pull">Co když ale odpověď nepřichází dalším přemýšlením o tomtéž? Co když v nás už je a potřebuje jen trochu ticha, aby se mohla ozvat?</p>
+    <p>Hluboké naslouchání pro mě není další technika, kterou se musíme naučit. Je o přirozenosti, na kterou si vzpomínáme a ke které se vracíme.</p>
+    <p>Když se v nás trochu ztiší, najednou je slyšet i to, co předtím zanikalo. A pak se můžeme rozhodovat, i když ještě nevidíme celou cestu.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="narrow">
+      <h2>Jak kurz probíhá</h2>
+      <p>Osm čtvrtečních večerů na Zoomu, vždy od 18 do 20 hodin. Skupina lidí, které zajímají podobné otázky jako vás. Budeme objevovat, sdílet a zkoušet si naslouchání na vlastní kůži, protože vlastní prožitek se nedá ničím nahradit.</p>
+      <p>Mezi setkáními dostanete vždy něco, čeho si můžete ve svém životě všímat. Nejde o další povinnost, spíš o pozornost k tomu, co se vám děje tak jako tak. Právě tam často něco docvakne.</p>
+      <p>Každé setkání nahrávám. Když nemůžete přijít, nic vám neuteče, a ke všem záznamům se můžete vracet ještě rok po skončení kurzu.</p>
+    </div>
+
+    <ol class="sessions">
+      <li class="card"><span class="dates">čtvrtek 21. 1.</span><h3>Naslouchání jako umění být</h3><p>Rozdíl mezi tím něco slyšet a opravdu naslouchat.</p></li>
+      <li class="card"><span class="dates">čtvrtek 28. 1.</span><h3>Když tělo promlouvá moudřeji než hlava</h3><p>Všímat si pocitů a myšlenek, aniž bychom je hned hodnotili.</p></li>
+      <li class="card"><span class="dates">čtvrtek 4. 2.</span><h3>Rozumět sobě bez překladu</h3><p>Zkoumat, co prožíváme, s otevřeností místo rozboru.</p></li>
+      <li class="card"><span class="dates">čtvrtek 11. 2.</span><h3>Život, který tě vede</h3><p>Jak pocity, myšlenky a životní situace ovlivňují, kudy se vydáváme.</p></li>
+      <li class="card"><span class="dates">čtvrtek 18. 2.</span><h3>Pochybnosti jako průvodci</h3><p>Co když pochybnost není stopka, ale otázka, kterou stojí za to prozkoumat?</p></li>
+      <li class="card"><span class="dates">čtvrtek 25. 2.</span><h3>Odvaha poslechnout</h3><p>Prostor pro malý další krok, o kterém rozhodujete jen vy.</p></li>
+      <li class="card"><span class="dates">čtvrtek 4. 3.</span><h3>Naslouchání jako způsob života</h3><p>Jak to, co objevíte, přenést do práce, vztahů a obyčejných dní.</p></li>
+      <li class="card"><span class="dates">čtvrtek 11. 3.</span><h3>Společné završení</h3><p>Co se v nás usadilo, sdílení a rozloučení.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="strip">
+  <div class="wrap"><p>Co by se ozvalo, kdyby se ve vás na chvíli ztišilo?</p></div>
+</section>
+
+<section class="alt">
+  <div class="wrap">
+    <div class="narrow">
+      <h2>Co si můžete odnést</h2>
+      <p>Nemůžu vám slíbit, co přesně se ve vás pohne. Nikdy nevím, co se ukáže. Můžu vám ale říct, co se během kurzu můžete učit:</p>
+      <ul class="list-clean">
+        <li>rozhodovat se s větším klidem, i když ještě nemáte všechny odpovědi,</li>
+        <li>rozlišit, co opravdu chcete, a co si jen myslíte, že byste měli,</li>
+        <li>brát vlastní zkušenost vážně, místo abyste hledali odpovědi jen zvenčí,</li>
+        <li>naslouchat tak, aby vám to zůstalo i v práci, ve vztazích a ve chvílích sami se sebou.</li>
+      </ul>
+    </div>
+    <div class="scenes">
+      <div class="card">
+        <h3>Kurz je pro vás, pokud</h3>
+        <ul class="list-clean">
+          <li>cítíte, že váš dosavadní způsob fungování přestal stačit,</li>
+          <li>umíte naslouchat druhým a chcete slyšet i sebe,</li>
+          <li>jste zvědaví a věci si rádi ověříte na vlastní kůži,</li>
+          <li>chcete to zkoumat ve skupině lidí, kteří řeší podobné otázky.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Kurz není pro vás, pokud</h3>
+        <ul class="list-clean">
+          <li>hledáte rychlý návod, co přesně máte udělat,</li>
+          <li>čekáte, že vám někdo řekne, jak se rozhodnout,</li>
+          <li>potřebujete terapeutickou nebo lékařskou péči. Kurz ji nenahrazuje.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap split flip">
+    <div>
+      <h2>Proč zrovna se mnou</h2>
+      <p>Roky jsem hledala techniky, postupy a systémy, jak žít líp. Každý trochu pomohl, ale vždycky jen na chvíli.</p>
+      <p>A pak jsem zažila, jaké to je, když mi někdo opravdu naslouchá.</p>
+      <p class="pull">Nepotřebovala jsem opravit, nepotřebovala jsem rady, jak žít vlastní život.</p>
+      <p>Dlouho jsem si myslela, že moje role je radit. Až jsem si všimla, že lidem pomáhá něco jiného: prostor, ve kterém najdou vlastní odpovědi.</p>
+      <p>Dnes vedu workshopy a skupinové programy hlubokého naslouchání a mandalové dýchánky a školím lidi z úřadů a sociálních služeb. A pořád mě fascinuje, co všechno se v lidech při naslouchání objeví.</p>
+      <p><a href="o-mne.html">Víc o mně</a></p>
+    </div>
+    <div class="side-photo">
+      <img src="assets/photos/hero-o-mne.jpg" alt="Karolína Kofroňová se směje před kvetoucím šeříkem">
+    </div>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap">
+    <h2>Co říkají lidé, kteří se mnou byli ve skupině</h2>
+    <div class="scenes">
+      <blockquote class="quote">
+        <p>„Prozkoumávaly jsme spolu cestu štěstí a bylo to nádherných 6 týdnů dívat se směrem tam, kam se spousta lidí stále bojí podívat. V bezpečném prostředí s lidmi plnými lásky je to o to jednodušší. To, co jsem si z kurzu odnesla, je k nezaplacení.“</p>
+        <cite>— Andrea Fojtíková, online program Řekni svému štěstí ANO</cite>
+      </blockquote>
+      <blockquote class="quote">
+        <p>„Jako kdybych v její přítomnosti neměla pocit, že je snad něco se mnou špatně. Kája nabízí prostor, kde se člověk může uvolnit a být sám sebou. Člověk si připadá rovnocenně.“</p>
+        <cite>— Markéta Ďurišová, mandalový dýchánek</cite>
+      </blockquote>
+      <blockquote class="quote">
+        <p>„Postupně jsem si opravdu začala všímat věcí okolo sebe a uvědomovat si samu sebe. Přestala jsem se zabývat tím, co si o mně lidé pomyslí. Nejdůležitější je, že jsem si začala vážit sama sebe.“</p>
+        <cite>— Šárka Větrovská</cite>
+      </blockquote>
+      <blockquote class="quote">
+        <p>„V její přítomnosti se cítím vždy v bezpečí a v pořádku se všemi svými myšlenkami a pocity. Umí naslouchat a obrátit mou pozornost směrem, kterým mě zatím nenapadlo se dívat.“</p>
+        <cite>— Katka Kroutilová</cite>
+      </blockquote>
+    </div>
+  </div>
+</section>
+
+<section id="ochutnavka">
+  <div class="wrap narrow center">
+    <h2>Chcete si to nejdřív vyzkoušet?</h2>
+    <p>Přijďte na ochutnávku. Je zdarma a online, v <strong>úterý 12. ledna 2027 od 18:00 do 19:15</strong>.</p>
+    <p>Řeknu vám, jak kurz probíhá, a hlavně si naslouchání sami na chvíli zažijete. Pak se můžete v klidu rozhodnout, jestli je to pro vás.</p>
+    <div class="signup">
+      <div class="ml-embedded" data-form="k47iNg"></div>
+      <p class="fine">Podrobnosti najdete v <a href="ochrana-udaju.html">zásadách zpracování osobních údajů</a>.</p>
+    </div>
+  </div>
+</section>
+
+<section class="dark" id="prihlaska">
+  <div class="wrap offer">
+    <h2>Přes naše uši k vlastní duši</h2>
+    <p>8 týdnů · online · od 21. 1. 2027</p>
+    <p class="price">7 900 Kč</p>
+    <p>Můžete zaplatit najednou, nebo ve dvou splátkách po 3 950 Kč.<br>O splátky si mi napište a pošlu vám fakturu.</p>
+    <div class="includes">
+      <h3>V ceně máte</h3>
+      <ul class="list-clean">
+        <li>8 setkání na Zoomu, každý čtvrtek 18:00–20:00 (21. 1. – 11. 3. 2027)</li>
+        <li>záznam každého setkání, k dispozici až do 11. 3. 2028</li>
+        <li>mezi setkáními podněty k všímání ve vlastním životě</li>
+        <li>skupinu nejvýš 20 lidí</li>
+      </ul>
+    </div>
+    <p><strong>Přihlásit se můžete do středy 20. 1. 2027, 20:00.</strong></p>
+    <div class="btn-row">
+      <a class="btn btn-light" href="https://buy.stripe.com/7sY00jacx0Mb3FI4QAb7y09">Přihlásit se a zaplatit</a>
+      <a class="btn btn-ghost" href="mailto:kajakofra@gmail.com?subject=Kurz%20P%C5%99es%20na%C5%A1e%20u%C5%A1i%20%E2%80%93%20spl%C3%A1tky">Chci platit ve splátkách</a>
+    </div>
+    <p class="fine">Přihlášením souhlasíte s <a href="obchodni-podminky-kurz.html">obchodními podmínkami kurzu</a>.</p>
+    <p class="fine">Už máte kurz zaplacený a rozmysleli jste si to? Do 14 dnů od nákupu můžete <a href="odstoupeni-od-smlouvy.html">odstoupit od smlouvy</a>.</p>
+  </div>
+</section>
+
+<section class="faq">
+  <div class="wrap narrow">
+    <h2>Časté otázky</h2>
+    <h3>Potřebuju nějaké zkušenosti s nasloucháním nebo seberozvojem?</h3>
+    <p>Nepotřebujete. Nezáleží na tom, kolik kurzů máte za sebou. Stačí zvědavost.</p>
+    <h3>Co když na některé setkání nemůžu?</h3>
+    <p>Každé setkání nahrávám a záznamy máte k dispozici ještě rok po skončení kurzu.</p>
+    <h3>Musím na setkáních mluvit?</h3>
+    <p>Nemusíte. Budu ráda, když budete sdílet, ale nikoho nenutím a můžete i jen poslouchat. Součástí setkání jsou také cvičení ve dvojicích nebo v malých skupinách, kde si naslouchání zkoušíme navzájem a kde se mluví. Tahle cvičení se nenahrávají.</p>
+    <h3>Je to terapie?</h3>
+    <p>Není. Kurz je prostor pro objevování a vlastní zkušenost. Terapeutickou ani lékařskou péči nenahrazuje.</p>
+    <h3>Jak funguje platba ve splátkách?</h3>
+    <p>Napište mi a pošlu vám fakturu na první polovinu, 3 950 Kč. Fakturu na druhou polovinu dostanete o měsíc později. Splatnost je vždycky 14 dní.</p>
+    <h3>Co když se nás přihlásí málo?</h3>
+    <p>Kurz otevřu, když se přihlásí aspoň tři lidé. Kdyby vás bylo méně, ozvu se vám a vyberete si: buď to spolu zkusíme i v menší skupině, nebo vám vrátím celou platbu.</p>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap narrow center">
+    <h2>Pojďte to spolu zkoumat.</h2>
+    <p>Osm čtvrtků, malá skupina a prostor slyšet sami sebe. Těším se na vás.</p>
+    <div class="btn-row">
+      <a class="btn btn-accent" href="#prihlaska">Chci se přihlásit</a>
+      <a class="btn btn-ghost" href="#ochutnavka">Nejdřív ochutnávka</a>
+    </div>
+  </div>
+</section>
+
+<!-- MailerLite Universal -->
+<script>
+    (function(w,d,e,u,f,l,n){w[f]=w[f]||function(){(w[f].q=w[f].q||[])
+    .push(arguments);},l=d.createElement(e),l.async=1,l.src=u,
+    n=d.getElementsByTagName(e)[0],n.parentNode.insertBefore(l,n);})
+    (window,document,'script','https://assets.mailerlite.com/js/universal.js','ml');
+    ml('account', '2646715');
+</script>
+<!-- End MailerLite Universal -->
+
+<footer>
+  <div class="wrap">
+    <span>© <span id="year"></span> Karolína Kofroňová</span>
+    <a href="o-mne.html">O mně</a>
+    <span class="footer-legal"><a href="obchodni-podminky-kurz.html">Obchodní podmínky</a> · <a href="ochrana-udaju.html">Ochrana osobních údajů</a></span>
+    <a class="footer-withdraw" href="odstoupeni-od-smlouvy.html">Odstoupit od smlouvy</a>
+  </div>
+</footer>
+
+<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>

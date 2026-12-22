@@ -386,6 +386,7 @@ footer .wrap {
 }
 
 footer a { color: var(--primary-dark); text-decoration: none; }
+.footer-withdraw { border: 1px solid currentColor; border-radius: 999px; padding: 7px 16px; font-weight: 600; }
 
 /* Note box for placeholders during build */
 .todo {
@@ -405,7 +406,7 @@ footer a { color: var(--primary-dark); text-decoration: none; }
 .legal h3 { font-size: 1.05rem; margin: 1.6em 0 0.5em; font-family: "Work Sans", sans-serif; font-weight: 600; }
 .legal h3.clause-sub { display: flex; gap: 14px; }
 .legal .clause { display: flex; gap: 14px; margin: 0 0 0.9em; }
-.legal .clause > div { flex: 1; min-width: 0; }
+.legal .clause > div { flex: 1; min-width: 0; overflow-wrap: anywhere; }
 .legal .clause.l2 { margin-left: calc(3.2rem + 14px); }
 .legal ul { margin: 0 0 1.1em calc(3.2rem + 14px); padding-left: 1.1em; }
 .legal li { margin-bottom: 0.45em; }
