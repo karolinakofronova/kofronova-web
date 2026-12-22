@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Děkuju — odběr novinek je potvrzený</title>
+<meta name="description" content="Potvrzení odběru novinek od Karolíny Kofroňové.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="preload" href="assets/fonts/fraunces-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/worksans-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html">
+      <img src="assets/logo-circle.png" alt="Karolína Kofroňová – logo">
+      <span>
+        <span class="brand-name">Karolína Kofroňová</span>
+        <span class="brand-tagline">Hluboké naslouchání &amp; 3P</span>
+      </span>
+    </a>
+    <button class="nav-toggle" aria-label="Otevřít menu" onclick="document.querySelector('.main-nav').classList.toggle('open')">☰</button>
+    <nav class="main-nav">
+      <a href="index.html">Úvod</a>
+      <a href="o-mne.html">O mně</a>
+      <a href="kurz-pres-nase-usi.html">Kurz Přes naše uši</a>
+      <a href="e-book.html">E-book zdarma</a>
+      <a href="o-mne.html#kontakt">Kontakt</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero" style="padding-bottom:60px;">
+  <div class="wrap" style="max-width:720px;">
+    <span class="eyebrow">Hotovo</span>
+    <h1>Děkuju, je to potvrzené</h1>
+    <p class="lede">Budu posílat tipy k naslouchání a pozvánky na workshopy a programy. Odhlásit se jde kdykoli, odkaz je dole v každém e-mailu.</p>
+    <p>Těším se.<br>Karolína</p>
+    <div class="btn-row">
+      <a class="btn btn-primary" href="index.html">Zpět na web</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>© <span id="year"></span> Karolína Kofroňová</span>
+    <span><a href="mailto:kajakofra@gmail.com">kajakofra@gmail.com</a> · <a href="tel:+420604182941">+420 604 182 941</a></span>
+    <span class="footer-legal"><a href="obchodni-podminky-kurz.html">Obchodní podmínky</a> · <a href="ochrana-udaju.html">Ochrana osobních údajů</a></span>
+    <a class="footer-withdraw" href="odstoupeni-od-smlouvy.html">Odstoupit od smlouvy</a>
+  </div>
+</footer>
+<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
